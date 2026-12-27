@@ -4,6 +4,8 @@
 
 Bundled with Uncia SkyBlock+, and also available separately if you want to build your own instance around it.
 
+> **Links:** [Modrinth](https://modrinth.com/mod/unciacore) · [GitHub](https://github.com/LevaroDD/UnciaCore) · [Issues](https://github.com/LevaroDD/UnciaCore/issues) · [Uncia SkyBlock+ modpack](https://modrinth.com/modpack/leopard-skyblock-modpack)
+
 ---
 
 ## ✨ What it does
@@ -65,7 +67,7 @@ Bundled with Uncia SkyBlock+, and also available separately if you want to build
 ## 🚀 Installation
 
 1. Install **Fabric 0.20.1** for **Minecraft 26.3** (or use the **[Uncia SkyBlock+](https://modrinth.com/modpack/leopard-skyblock-modpack)** modpack, which includes UnciaCore and everything pre-configured).
-2. Drop `unciacore-1.jar` into your `mods/` folder.
+2. Drop `unciacore-1.jar` into your `mods/` folder — get it from [Modrinth](https://modrinth.com/mod/unciacore) or [GitHub Releases](https://github.com/LevaroDD/UnciaCore/releases/latest).
 3. Launch the game and click **UnciaCore** on the title screen (or run `/unciacore` in game).
 
 ---
@@ -77,4 +79,4 @@ Bundled with Uncia SkyBlock+, and also available separately if you want to build
 - **UnciaCore** is released under the **MIT License** — see the `LICENSE` file in the jar/source repository.
 - Built by the **Uncia SkyBlock+ contributors**.
 
-**Source & issues:** [github.com/SnowLeopardSkyBlock/UnciaCore](https://github.com/SnowLeopardSkyBlock/UnciaCore)
+**Source & issues:** [github.com/LevaroDD/UnciaCore](https://github.com/LevaroDD/UnciaCore) · [Report an issue](https://github.com/LevaroDD/UnciaCore/issues)

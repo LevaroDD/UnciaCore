@@ -19,8 +19,8 @@ Everything in this folder is ready to upload manually. Both projects launch as *
 | Environment | Client-side required, Server-side unsupported |
 | Icon | `modpack/icon.png` (512×512) |
 | Description / body | paste the whole of `modpack/description.md` |
-| Source link | `https://github.com/SnowLeopardSkyBlock/UnciaCore` |
-| Issues link | `https://github.com/SnowLeopardSkyBlock/UnciaCore/issues` |
+| Source link | `https://github.com/LevaroDD/Uncia-SkyBlock-Plus` |
+| Issues link | `https://github.com/LevaroDD/Uncia-SkyBlock-Plus/issues` |
 | Wiki / Discord / Donation | leave empty |
 
 Summary (exact, 144 chars):
@@ -62,8 +62,8 @@ Optional files to attach/link on the page: `modpack/CREDITS.md`, `modpack/LICENS
 | Loaders / versions | Fabric · 26.3 (added with the version below) |
 | Icon | `mod/icon.png` (512×512) |
 | Description / body | paste the whole of `mod/description.md` |
-| Source link | `https://github.com/SnowLeopardSkyBlock/UnciaCore` |
-| Issues link | `https://github.com/SnowLeopardSkyBlock/UnciaCore/issues` |
+| Source link | `https://github.com/LevaroDD/UnciaCore` |
+| Issues link | `https://github.com/LevaroDD/UnciaCore/issues` |
 | Wiki / Discord / Donation | leave empty |
 
 Summary (exact, 147 chars):
@@ -93,7 +93,7 @@ Optional file to attach/link: `mod/LICENSE`.
 
 None required. If you want a gallery image:
 - Modpack icon / logo: `modpack/icon.png` (transparent Uncia emblem, 512×512)
-- Real shader screenshots available: `UnciaCore/artwork/screenshots/shaders/visuals-default.png` and `visuals-shaders.png`
+- Real shader screenshots available inside the mod jar: `assets/unciacore/textures/previews/tiles/visuals-default.png` and `visuals-shaders.png`
 
 ---
 
