@@ -1,0 +1,1 @@
+Setup and configuration companion for Uncia SkyBlock+: one clean window for performance, visuals, HUD, game helpers, routes, keybinds and backups.
